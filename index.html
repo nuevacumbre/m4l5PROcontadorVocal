@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio M4L5 - Contador de Vocales</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <h1>🔤 Contador de Vocales</h1>
+      <p>Módulo 4 · Lección 5 · Funciones expresivas y arreglos</p>
+    </header>
+
+    <main class="app__main">
+      <!-- Panel de instrucciones -->
+      <section class="card card--info">
+        <h2>📝 Instrucciones</h2>
+        <p>
+          Ingresa varias palabras (una por línea) en el cuadro de texto.
+          El programa sumará todas las vocales presentes en el conjunto de palabras.
+        </p>
+        <p class="card__hint">
+          Se consideran vocales: a, e, i, o, u (incluyendo tildes).
+        </p>
+      </section>
+
+      <!-- Panel de entrada -->
+      <section class="card">
+        <h2>✍️ Ingresar palabras</h2>
+
+        <label for="texto" class="field-label">Palabras (una por línea):</label>
+        <textarea
+          id="texto"
+          class="field-textarea"
+          placeholder="Ejemplo:
+hola
+módulo
+JavaScript"
+        ></textarea>
+
+        <div class="actions">
+          <button id="btnContar" class="btn btn--primary">
+            🔍 Contar vocales
+          </button>
+          <button id="btnLimpiar" class="btn btn--secondary">
+            🧹 Limpiar
+          </button>
+        </div>
+      </section>
+
+      <!-- Panel de resultado -->
+      <section class="card card--result">
+        <h2>📊 Resultado</h2>
+        <p id="resultado" class="resultado">
+          Aún no se han procesado palabras.
+        </p>
+
+        <p id="detalle" class="resultado resultado--detalle"></p>
+      </section>
+    </main>
+
+    <footer class="app__footer">
+      <small>
+        Ejercicio Práctico 1 · Módulo 4 Lección 5 ·
+        Contar vocales en una lista de palabras.
+      </small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
